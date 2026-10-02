@@ -19,21 +19,23 @@ Most of my research is theoretical, but I am also excited about experimental res
 <p>&nbsp;</p>
 
 
-## Selected research
+## Latest research
 
 [Click here](publications) for a full list of my research papers, including 8+ peer-reviewed publications. [This short paper](https://doi.org/10.65109/SLTP2592) gives a concise summary of my PhD research (so far). Below is a selection of my favourite recent works.
 
 - **A Minimax Perspective on Almost-Stable Matchings**, Frederik Glitzner and David Manlove. [[Full preprint](https://arxiv.org/abs/2601.14195)] [[AAMAS 2026](https://doi.org/10.65109/PCDE6577)]
   - When full stability in a matching market is unachievable, how should we distribute the instability? Standard approaches minimise instability globally, which can unfairly concentrate justified envy locally onto a few agents. We introduce a minimax approach to this problem: what if we minimise the worst-case instability experienced by any single participant? While we uncover strong computational intractability barriers and discouraging bounds for worst-case outcomes, we provide fast approximate and heuristic approaches and show promising average-case results.
 
+- **Unsolvability and Beyond in Many-to-Many Non-bipartite Stable Matching**, Frederik Glitzner and David Manlove. [[ACM Transactions on Economics and Computation](https://doi.org/10.1145/3814616)] [[SAGT 2025](https://doi.org/10.1007/978-3-032-03639-1_15)]
+  - In complex matching markets, participants can have non-unit capacity constraints and non-bipartite preferences. This model generalises the classical Stable Roommates model, but it inherits its fundamental limitation: a stable matching might not exist. How can we characterise the structure of such markets, and can we exploit this structure algorithmically to still find good solutions? Building on classical stable matching theory, we introduce the "generalised stable partition" (GSP), a powerful tool that neatly characterises the solution space. We show that GSPs can be computed efficiently and how to use GSPs to find near-feasible stable matchings.
+    
 - **Near-Feasible Stable Matchings: Incentives and Optimality**, Frederik Glitzner. [[Full preprint](https://arxiv.org/abs/2602.10851)] [[AAMAS 2026](https://doi.org/10.65109/RZEM3915)]
   - In centralised matching markets, what happens when no stable outcome exists? Recent "near-feasibility" approaches tweak agent capacities to reach existence. But this raises questions: (how much) do these modifications affect stability in the original market, and do they give participants a strong incentive to deviate? We develop a formal framework to quantify these strategic incentives in capacitated, non-bipartite matching markets. Surprisingly, we show that minimal capacity modifications and minimal deviation incentives are fundamentally compatible, and optimal solutions can often be computed efficiently.
 
 - **Weakly Popular and Super Popular Matchings**, Gergely Csáji and Frederik Glitzner. [[Preprint](https://arxiv.org/abs/2310.12269)]
   - Popular matchings offer a democratic way, based on a majority vote, to clear a centralised market: an outcome is popular if it is not defeated by another outcome. Unfortunately, in the matching context, popular outcomes are not guaranteed to exist when preferences contain ties. We introduce weak and super popularity, two refined voting mechanisms where agents either never or always support a different outcome if it provides equal utility. We prove that weakly popular matchings always exist and, while computing maximum-size weakly popular matchings turns out to be computationally hard, we provide an efficient approximation algorithm with tight guarantees. Our evaluation on real junior doctor allocation data shows that our mechanism can successfully match almost all doctors while causing only minimal instability.
 
-- **Unsolvability and Beyond in Many-to-Many Non-bipartite Stable Matching**, Frederik Glitzner and David Manlove. [[Transactions on Economics and Computation](https://doi.org/10.1145/3814616)]
-  - In complex matching markets, participants can have non-unit capacity constraints and non-bipartite preferences. This model generalises the classical Stable Roommates model, but it inherits its fundamental limitation: a stable matching might not exist. How can we characterise the structure of such markets, and can we exploit this structure algorithmically to still find good solutions? Building on classical stable matching theory, we introduce the "generalised stable partition" (GSP), a powerful tool that neatly characterises the solution space. We show that GSPs can be computed efficiently and how to use GSPs to find near-feasible stable matchings.
+
 
 
 <p>&nbsp;</p>
