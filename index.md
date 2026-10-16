@@ -81,6 +81,7 @@ On the editorial side, I have reviewed for the journals
 - [Transactions on Economics and Computation (TEAC)](https://dl.acm.org/journal/teac)
 
 and for the conferences
+- [26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS)](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)
 - [European Symposium on Algorithms 2026 (ESA)](https://algo-conference.org/2026/esa/)
 - [8th International Workshop on Matching Under Preferences (MATCH-UP)](https://matchup2026.crest.science/)
 - [Symposium On Discrete Algorithms 2025 (SODA)](https://www.siam.org/conferences-events/siam-conferences/soda25/)
