@@ -9,11 +9,9 @@ _Website last updated: November 2026_.
 <p>&nbsp;</p>
 
 ## Research interests
-I am mainly interested in problems at the intersection of computing, mathematics, and economics. I tackle questions like _"What are good/fair/robust rules and outcomes, and can we design efficient algorithms to achieve them?"_. 
+I am mainly interested in problems at the intersection of computing, mathematics, and economics. I tackle questions like _"What are good/fair/robust rules and outcomes, and can we design efficient algorithms to achieve them?"_. Some broader keywords are Algorithms & Complexity, Multiagent Systems & AI, Market and Mechanism Design, (Algorithmic) Game Theory, and (Computational) Social Choice. Most of my research is theoretical, but I am also excited about experimental research, real-world applications, and tools (e.g., see our platform [matwa.optimalmatching.com](https://matwa.optimalmatching.com/)). 
 
-My current research focuses on **matching** and **allocation** problems involving preferences or utilities, such as _Stable Roommates_, _Stable Fixtures_, _Housing Markets_, and _Kidney Exchanges_. 
-
-Some broader keywords are Algorithms & Complexity, Multiagent Systems & AI, Market and Mechanism Design, (Algorithmic) Game Theory, and (Computational) Social Choice. Most of my research is theoretical, but I am also excited about experimental research, real-world applications, and tools (e.g., see our platform [matwa.optimalmatching.com](https://matwa.optimalmatching.com/)). 
+My current research focuses on **matching** and **allocation** problems involving preferences or utilities, such as _Stable Roommates_, _Stable Fixtures_, _Housing Markets_, and _Kidney Exchanges_. In particular, much of my work has focused on complex stable matching problems where full stability is unachievable (e.g., non-bipartite stable matching) and on the algorithmic and economic trade-offs surrounding alternative solution concepts.
 
 I am grateful for excellent PhD supervision by [Professor David Manlove](https://www.dcs.gla.ac.uk/~davidm/) and [Dr Sofiat Olaosebikan](https://www.dcs.gla.ac.uk/~sofiat/).
 <p>&nbsp;</p>
