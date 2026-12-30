@@ -2,16 +2,19 @@
 layout: page
 --- 
 
-Hi there, I am a 4th-year PhD student and Minerva Scholar at the University of Glasgow.
+Hi there, I am a 4th-year PhD student and Minerva Scholar at the University of Glasgow working at the intersection of computing, economics, and mathematics.
 
-_Website last updated: November 2026_.
+_Website last updated: December 2026_.
 
 <p>&nbsp;</p>
 
 ## Research interests
-I am mainly interested in problems at the intersection of computing, mathematics, and economics. I tackle questions like _"What are good/fair/robust rules and outcomes, and can we design efficient algorithms to achieve them?"_. Some broader keywords are Algorithms & Complexity, Multiagent Systems & AI, Market and Mechanism Design, (Algorithmic) Game Theory, and (Computational) Social Choice. Most of my research is theoretical, but I am also excited about experimental research, real-world applications, and tools (e.g., see our platform [matwa.optimalmatching.com](https://matwa.optimalmatching.com/)). 
+Currently, I am mainly working on problems in the algorithmics of fair collective non-financial decision making and mechanism & market design more broadly, with applications to matching, assignment, and exchange markets. 
+I tackle questions like _"What are good/fair/robust rules and outcomes, and can we design efficient algorithms to achieve them?"_. 
+Some broader keywords are Algorithms & Complexity, Multiagent Systems, AI, (Algorithmic) Game Theory, and (Computational) Social Choice. 
+Most of my research is theoretical, but I am also excited about experimental research, real-world applications, and tools (e.g., see our platform [matwa.optimalmatching.com](https://matwa.optimalmatching.com/)). 
 
-My current research focuses on **matching** and **allocation** problems involving preferences or utilities, such as _Stable Roommates_, _Stable Fixtures_, _Housing Markets_, and _Kidney Exchanges_. In particular, much of my work has focused on complex stable matching problems where full stability is unachievable (e.g., non-bipartite stable matching) and on the algorithmic and economic trade-offs surrounding alternative solution concepts.
+My current research focuses on **matching** and **allocation** problems involving preferences or utilities, such as _School Choice_, _Housing Markets_, _Kidney Exchange_, _Roommates_, and _Fixtures_. In particular, much of my work focuses on complex stable matching problems where full stability is unachievable (e.g., non-bipartite stable matching or matching with couples) and on the algorithmic and economic trade-offs surrounding alternative solution concepts.
 
 I am grateful for excellent PhD supervision by [Professor David Manlove](https://www.dcs.gla.ac.uk/~davidm/) and [Dr Sofiat Olaosebikan](https://www.dcs.gla.ac.uk/~sofiat/).
 <p>&nbsp;</p>
@@ -19,7 +22,7 @@ I am grateful for excellent PhD supervision by [Professor David Manlove](https:/
 
 ## Latest research
 
-[Click here](publications) for a full list of my research papers, including 8+ peer-reviewed publications. [This short paper](https://doi.org/10.65109/SLTP2592) gives a concise summary of my PhD research (so far). Below is a selection of my latest works.
+[Click here](publications) for a full list of my research papers, including 10+ peer-reviewed publications. [This short paper](https://doi.org/10.65109/SLTP2592) gives a concise summary of my PhD research (between 09/2023 and 01/2026). Below is a selection of my latest works.
 
 - **A Minimax Perspective on Almost-Stable Matchings**, Frederik Glitzner and David Manlove. [[Full preprint](https://arxiv.org/abs/2601.14195)] [[AAMAS 2026](https://doi.org/10.65109/PCDE6577)]
   - When full stability in a matching market is unachievable, how should we distribute the instability? Standard approaches minimise instability globally, which can unfairly concentrate justified envy locally onto a few agents. We introduce a minimax approach to this problem: what if we minimise the worst-case instability experienced by any single participant? While we uncover strong computational intractability barriers and discouraging bounds for worst-case outcomes, we provide fast approximate and heuristic approaches and show promising average-case results.
@@ -30,7 +33,7 @@ I am grateful for excellent PhD supervision by [Professor David Manlove](https:/
 - **Near-Feasible Stable Matchings: Incentives and Optimality**, Frederik Glitzner. [[Full preprint](https://arxiv.org/abs/2602.10851)] [[AAMAS 2026](https://doi.org/10.65109/RZEM3915)]
   - In centralised matching markets, what happens when no stable outcome exists? Recent "near-feasibility" approaches tweak agent capacities to reach existence. But this raises questions: (how much) do these modifications affect stability in the original market, and do they give participants a strong incentive to deviate? We develop a formal framework to quantify these strategic incentives in capacitated, non-bipartite matching markets. Surprisingly, we show that minimal capacity modifications and minimal deviation incentives are fundamentally compatible, and optimal solutions can often be computed efficiently.
 
-- **Weakly Popular and Super Popular Matchings**, Gergely Csáji and Frederik Glitzner. [[Full preprint](https://arxiv.org/abs/2310.12269)]
+- **Weakly Popular and Super Popular Matchings**, Gergely Csáji and Frederik Glitzner. [[Full preprint](https://arxiv.org/abs/2310.12269)] [AAMAS 2027]
   - Popular matchings offer a democratic way, based on a majority vote, to clear a centralised market: an outcome is popular if it is not defeated by another outcome. Unfortunately, in the matching context, popular outcomes are not guaranteed to exist when preferences contain ties. We introduce weak and super popularity, two refined voting mechanisms where agents either never or always support a different outcome if it provides equal utility. We prove that weakly popular matchings always exist and, while computing maximum-size weakly popular matchings turns out to be computationally hard, we provide an efficient approximation algorithm with tight guarantees. Our evaluation on real junior doctor allocation data shows that our mechanism can successfully match almost all doctors while causing only minimal instability.
 
 - [see more here](publications)
